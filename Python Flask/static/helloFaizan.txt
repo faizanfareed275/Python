@@ -1,0 +1,1 @@
+Hi Every one. this content is written in static directory structure in a helloFaizan.txt

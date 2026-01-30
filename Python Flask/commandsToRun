@@ -1,0 +1,26 @@
+// To install virtual Environment
+Command: pip install virtualenv
+
+// create Env
+Commmand: virtualenv env
+
+// We need to set execution policy by running command in powershell(windows powershell not VS code) to run our virtal environment(otherwise our virutal environment will not acitivate). to run the below command we need to open powershell as : run as administrator
+Command: Set ExecutionPolicy unrestricted
+
+// to install flask (flask will install in virtual environment because we are using virtual environment)
+Command: pip install flask
+
+// Now we will create a database first we need to install a package so will use follwing command
+Command: pip instlall flask-sqlalchemy
+
+
+// now I want to create a database. first we will run command in termninal
+Command: python
+command: from app import app, db, Todo
+
+with app.app_context():
+    todos = Todo.query.all()
+    print(todos)
+
+
+
